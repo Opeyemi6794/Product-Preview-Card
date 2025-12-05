@@ -1,0 +1,114 @@
+:root {
+
+    /* primary */
+
+    --Green-500: hsl(158, 36%, 37%);
+    --Green-700: hsl(158, 42%, 18%);
+
+
+    /* neutral */
+
+    --Black: hsl(212, 21%, 14%);
+    --Grey: hsl(228, 12%, 48%);
+    --Cream: hsl(30, 38%, 92%);
+    --White: hsl(0, 0%, 100%);
+}
+
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+    padding: 2rem;
+    background: var(--Cream);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+main {
+    background: var(--White);
+    overflow: hidden;
+    border-radius: 12px;
+    flex-wrap: wrap;
+    max-width: 600px;
+    margin: auto;
+    display: flex;
+}
+
+picture {
+    flex: 1 1 300px;
+}
+
+picture img {
+    width: 100%;
+    height: 100;
+    object-fit: cover;
+    display: block;
+}
+
+.card-text {
+    flex: 1 1 300px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 1.5rem;
+    gap: 1.2rem;
+}
+
+.perfume {
+    color: var(--Grey);
+    letter-spacing: 0.2rem;
+    font-family: 'Fraunces', serif;
+}
+
+.name {
+    font-size: 2rem;
+    color: var(--Black);
+    font-weight: 700;
+    font-family: 'Fraunces', serif;
+}
+
+.sentence {
+    line-height: 1.5;
+    color: var(--Grey);
+}
+
+.container {
+    display: flex;
+    align-items: center;
+    gap: 1.2rem;
+}
+
+.price {
+    color: var(--Green-500);
+    font-family: 'Fraunces', serif;
+    font-size: 2rem;
+    font-weight: 700;
+}
+
+.old-price {
+    color: var(--Grey);
+    text-decoration: line-through;
+}
+
+button {
+    display: flex;
+    justify-content: center;
+    gap: 1.2rem;
+    color: var(--White);
+    padding: 1rem;
+    background: var(--Green-500);
+    font-weight: 700;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.btn:hover {
+    background: var(--Green-700);
+}
